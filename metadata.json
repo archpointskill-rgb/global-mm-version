@@ -1,0 +1,6 @@
+{
+  "name": "EKASA Global",
+  "description": "Multi-modal personality and advisory report platform with public Google Sheet sync, deterministic scoring engines, counsellor verification workflows, and print-ready A4 reporting.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
